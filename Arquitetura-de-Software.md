@@ -1,34 +1,3 @@
-# Sumário
-
-* Contexto e requisitos
-* 1.1 Visão geral
-* 1.2 Principais requisitos
-
-
-* Arquitetura adotada
-* 2.1 Padrão/arquitetura
-* 2.2 Diagrama da arquitetura
-
-
-* Fluxo de dados
-* 3.1 Fluxo principal — Sessão de entrevista
-* 3.2 Etapas, transformações e validações
-* 3.3 Fluxo secundário — Cadastro de vaga por OCR
-* 3.4 Pipeline de fala → texto → análise (on-device)
-
-
-* Tecnologias e frameworks
-* Comunicação entre componentes
-* 5.1 View ↔ ViewModel
-* 5.2 ViewModel → Serviços/Dados
-* 5.3 Navegação (AppRouter)
-* 5.4 Resumo
-
-
-* Pontos em aberto
-
----
-
 ## 1. Contexto e requisitos
 
 ### 1.1 Visão geral
